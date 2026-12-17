@@ -1,0 +1,4 @@
+site,name,model,manufacturer,role,serial,interface,interface_type,ip_address
+Office 1,office1-sw01,C9300-48P,Cisco,Access Switch,FOC1234X0AB,Vlan100,virtual,10.1.0.2/24
+Office 1,office1-fw01,PA-440,Palo Alto Networks,Firewall,0123456789,ethernet1/1,1000base-t,10.1.0.1/24
+Office 2,office2-sw01,EX2300-24P,Juniper,Access Switch,JW3619A0001,irb.100,virtual,10.2.0.2/24

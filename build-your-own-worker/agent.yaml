@@ -1,0 +1,19 @@
+orb:
+  config_manager:
+    active: local
+  backends:
+    worker:
+    common:
+      diode:
+        target: grpc://your-diode-host:8080/diode
+        client_id: ${DIODE_CLIENT_ID}
+        client_secret: ${DIODE_CLIENT_SECRET}
+        agent_name: inventory-agent
+  policies:
+    worker:
+      inventory_csv:
+        config:
+          package: inventory_csv_worker
+          schedule: "0 * * * *"
+          csv_path: /opt/orb/inventory.csv
+        scope: {}

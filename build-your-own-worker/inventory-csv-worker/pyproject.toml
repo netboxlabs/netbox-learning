@@ -1,0 +1,13 @@
+[project]
+name = "inventory-csv-worker"
+version = "0.1.0"
+description = "Orb Agent worker that reads devices from a CSV file"
+requires-python = ">=3.10"
+dependencies = [
+    "netboxlabs-orb-worker==1.16.3",
+    "netboxlabs-diode-sdk==1.14.3",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
